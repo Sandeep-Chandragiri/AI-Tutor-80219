@@ -11,9 +11,9 @@ from tokenizers.pre_tokenizers import Whitespace
 # Step 1: Define words and their frequencies
 
 word_frequency = {
-    "play": 5,
-    "playing": 3,
-    "played": 2
+    "abab": 5,
+    "abac": 3,
+    "abcd": 2
 }
 
 print("========== WORD FREQUENCIES ==========")
