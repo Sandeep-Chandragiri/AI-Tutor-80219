@@ -1,2 +1,1 @@
-This is an AI-Tutor project
-using gemini external LLM API key
+This is AI-Tutor GenAI PBL project
